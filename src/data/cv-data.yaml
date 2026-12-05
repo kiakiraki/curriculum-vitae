@@ -60,8 +60,6 @@ skills:
       業務で約7年、顧客データを用いた PoC やシステム開発を実施。AIメディカルサービスでは、医療系の画像データ (内視鏡画像) を用いた画像認識モデルの研究開発、及び医療機関との共同研究を実施。
 
       主な対象は、画像データ、センサデータ(数値/時系列データ)など。顧客対応 (業務課題のヒアリング等) からモデルの作成、顧客システム開発までを含む、幅広い範囲を担当。
-
-      最近はMLOps基盤の整備に興味があり、MLFlowを用いた開発環境・実験管理基盤の構築、Kubeflowを用いた基盤の利用経験あり。
     tags:
       - Python
       - Flask
@@ -73,20 +71,34 @@ skills:
       - Pandas
       - OpenCV
       - Pillow
+      - BigQuery
+  - category: MLOps / Platform Engineering
+    description: |
+      SB Intuitionsにて、国産生成AI「Sarashina」の開発を支えるMLOps/LLMOps基盤の構築・運用、及び社内開発者向けのPlatform Engineeringを担当。モデル・データセットを管理するカタログシステムや、AIエージェントの評価・データ合成のためのクラウド・オンプレミスハイブリッドなSandbox環境などを構築。
+
+      それ以前にも、MLFlowを用いた開発環境・実験管理基盤の構築、Kubeflowを用いた基盤の利用経験あり。
+    tags:
+      - Go
+      - React
+      - Terraform
+      - AWS
+      - NVIDIA DGX SuperPOD
+      - Harbor
+      - vLLM
       - MLFlow
       - Kubeflow
-      - BigQuery
   - category: Backend
     description: |
-      業務で約3年、Ruby on Railsを用いたWebサービス開発を実施。MIXIでは、最大2000万ユーザ規模のWebサービスの開発・運用を実施した。
+      業務で約5年、Ruby on Railsを用いたWebサービス開発を実施。MIXIでは、最大2000万ユーザ規模のWebサービスの開発・運用を実施した。
 
-      その他、Python / Flaskを用いた開発経験などもあり。
+      その他、Python / Flask / FastAPIを用いた開発経験などもあり。
     tags:
       - Ruby
       - Ruby on Rails
       - Sidekiq
       - Python
       - Flask
+      - FastAPI
   - category: Windows Application
     description: |
       業務で約2年間、ミドルウェア製品 (システムバックアップソフトウェア) の開発を実施
@@ -121,16 +133,15 @@ skills:
       - VBScript
 aiTools:
   work:
-    - GitHub Copilot
     - Claude Code
-    - Codex CLI
-    - Devin
+    - OpenCode
   private:
-    - Gemini CLI
-    - Jules
-    - Codex
-    - Antigravity
+    - Meta Muse
+    - Claude Duet
+    - Grok Bot
 strengths:
+  - 国産LLM「Sarashina」のフルスクラッチ開発におけるMLOps/LLMOpsの実践経験
+  - ゼロから立ち上げたMLOps基盤を社内に布教し、共通ツールとして普及させた巻き込み力
   - 2000万人規模の大規模Webサービスにおける開発経験 (機械学習/バックエンド)
   - toBの機械学習案件において、顧客対応(問題定義)/データ分析/モデル作成/システム構築を一貫して実施した経験
   - 実際の顧客データ (特に、「汚い」「量の少ない」データ) を利用した機械学習モデル (特に Deep Learning) の作成経験
