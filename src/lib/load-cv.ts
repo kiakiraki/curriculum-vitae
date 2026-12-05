@@ -63,6 +63,13 @@ function collectUrls(data: CVData): Array<[string, string]> {
     }
   }
 
+  for (const talk of data.talks) {
+    pushUrl(urls, talk.eventUrl, `talks (${talk.event})`)
+    if (talk.slides) {
+      pushUrl(urls, talk.slides.url, `talks (${talk.event} slides)`)
+    }
+  }
+
   for (const item of data.others) {
     if (item.reference) {
       pushUrl(urls, item.reference.url, 'others')

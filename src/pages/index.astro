@@ -10,6 +10,7 @@ import WorkExperience from '../components/cv/WorkExperience.astro'
 import OSSContributions from '../components/cv/OSSContributions.astro'
 import PersonalProjects from '../components/cv/PersonalProjects.astro'
 import NetworkDiagram from '../components/cv/NetworkDiagram.astro'
+import Talks from '../components/cv/Talks.astro'
 import Others from '../components/cv/Others.astro'
 
 const cvData = loadCvData()
@@ -71,6 +72,7 @@ const cvData = loadCvData()
       <WorkExperience data={cvData.workExperience} />
       <OSSContributions data={cvData.ossContributions} />
       <PersonalProjects data={cvData.personalProjects} />
+      <Talks data={cvData.talks} />
       <NetworkDiagram />
       <Others data={cvData.others} />
     </main>

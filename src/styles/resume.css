@@ -405,11 +405,13 @@ h4 {
 }
 
 .strengths ul,
+.talks ul,
 .others ul {
   margin-left: 20px;
 }
 
 .strengths li,
+.talks li,
 .others li {
   margin-bottom: 10px;
   color: var(--secondary-text);
@@ -800,6 +802,7 @@ body[data-layout='pdf'] .oss-contributions .contribution-block {
   .ai-tools,
   .strengths,
   .oss-contributions,
+  .talks,
   .network-diagram,
   .others {
     break-inside: avoid;

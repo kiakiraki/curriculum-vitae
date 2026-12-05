@@ -474,6 +474,24 @@ personalProjects:
       - Grafana
       - SwitchBot API
       - React
+talks:
+  - date: 2026/12/22
+    event: MLOps/LLMOps/AgentOps 忘年LT大会 2026！
+    eventUrl: https://mlops.connpass.com/event/414536/
+    title: 国産生成AI「Sarashina」を支えるMLOps
+    slides: null
+  - date: 2026/12/11
+    event: gotanda.sre#2
+    eventUrl: https://gotanda-sre.connpass.com/event/410471/
+    title: 国産生成AI「Sarashina」のMLOps
+    slides: null
+  - date: 2026/08/19
+    event: 'Claude Code Fable 5 meetup！ #1'
+    eventUrl: https://findy-aiplus.connpass.com/event/401663/
+    title: まずはプロンプトガイドを読もう、話はそれからだ
+    slides:
+      label: Speaker Deck
+      url: https://speakerdeck.com/kiakiraki/mazuha-o-yomou-hanashi-ha-sore-karada
 others:
   - content: 社内ハッカソンの運営に参加 (富士通時代) - 「自転車向けナビゲーションシステム」のアイデアで1度優勝、その後運営側へ
     reference:

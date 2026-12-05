@@ -1,0 +1,34 @@
+---
+import type { CVTalk } from '../../types/cv-data'
+
+interface Props {
+  data: CVTalk[]
+}
+
+const { data } = Astro.props
+---
+
+<section class="talks">
+  <h2>登壇歴</h2>
+  <ul>
+    {data.map((talk) => (
+      <li>
+        {talk.date}{' '}
+        <a href={talk.eventUrl} target="_blank" rel="noopener noreferrer">
+          {talk.event}
+        </a>
+        <br />
+        <strong>{talk.title}</strong>
+        {talk.slides && (
+          <Fragment>
+            <br />
+            <strong>資料:</strong>{' '}
+            <a href={talk.slides.url} target="_blank" rel="noopener noreferrer">
+              {talk.slides.label}
+            </a>
+          </Fragment>
+        )}
+      </li>
+    ))}
+  </ul>
+</section>
