@@ -207,7 +207,7 @@ workExperience:
           - Sidekiq
           - FFmpeg
   - company: 株式会社AIメディカルサービス
-    period: 2020/02～2021/02
+    period: 2020/03～2021/02
     projects:
       - title: Deep Learning技術を用いた内視鏡 AI 製品の研究開発
         period: null
