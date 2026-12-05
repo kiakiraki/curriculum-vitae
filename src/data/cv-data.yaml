@@ -1,7 +1,7 @@
 meta:
   title: 鶴田 洸 - 職務経歴書
   description: 鶴田洸の職務経歴書 - 機械学習エンジニア/バックエンドエンジニア
-  updateDate: 2026/05現在
+  updateDate: 2026/12現在
 basicInfo:
   name:
     ja: 鶴田 洸
@@ -35,7 +35,7 @@ career:
   - period: 2026/05〜
     company: SB Intuitions株式会社
     details:
-      - プロダクト開発本部 AI Enabling部
+      - プロダクト開発本部 MLOps Engineer / Platform Engineer
   - period: 2021/03〜2026/04
     company: 株式会社MIXI
     details:
@@ -60,8 +60,6 @@ skills:
       業務で約7年、顧客データを用いた PoC やシステム開発を実施。AIメディカルサービスでは、医療系の画像データ (内視鏡画像) を用いた画像認識モデルの研究開発、及び医療機関との共同研究を実施。
 
       主な対象は、画像データ、センサデータ(数値/時系列データ)など。顧客対応 (業務課題のヒアリング等) からモデルの作成、顧客システム開発までを含む、幅広い範囲を担当。
-
-      最近はMLOps基盤の整備に興味があり、MLFlowを用いた開発環境・実験管理基盤の構築、Kubeflowを用いた基盤の利用経験あり。
     tags:
       - Python
       - Flask
@@ -73,20 +71,34 @@ skills:
       - Pandas
       - OpenCV
       - Pillow
+      - BigQuery
+  - category: MLOps / Platform Engineering
+    description: |
+      SB Intuitionsにて、国産生成AI「Sarashina」の開発を支えるMLOps/LLMOps基盤の構築・運用、及び社内開発者向けのPlatform Engineeringを担当。モデル・データセットを管理するカタログシステムや、AIエージェントの評価・データ合成のためのクラウド・オンプレミスハイブリッドなSandbox環境などを構築。
+
+      それ以前にも、MLFlowを用いた開発環境・実験管理基盤の構築、Kubeflowを用いた基盤の利用経験あり。
+    tags:
+      - Go
+      - React
+      - Terraform
+      - AWS
+      - NVIDIA DGX SuperPOD
+      - Harbor
+      - vLLM
       - MLFlow
       - Kubeflow
-      - BigQuery
   - category: Backend
     description: |
-      業務で約3年、Ruby on Railsを用いたWebサービス開発を実施。MIXIでは、最大2000万ユーザ規模のWebサービスの開発・運用を実施した。
+      業務で約5年、Webサービスのバックエンド開発を実施。MIXIでは、Ruby on Railsを用いて最大2000万ユーザ規模のWebサービスの開発・運用を実施した。
 
-      その他、Python / Flaskを用いた開発経験などもあり。
+      その他、Python / Flask / FastAPIを用いた開発経験などもあり。
     tags:
       - Ruby
       - Ruby on Rails
       - Sidekiq
       - Python
       - Flask
+      - FastAPI
   - category: Windows Application
     description: |
       業務で約2年間、ミドルウェア製品 (システムバックアップソフトウェア) の開発を実施
@@ -121,16 +133,16 @@ skills:
       - VBScript
 aiTools:
   work:
-    - GitHub Copilot
     - Claude Code
-    - Codex CLI
-    - Devin
+    - OpenCode
   private:
-    - Gemini CLI
-    - Jules
-    - Codex
-    - Antigravity
+    - Meta Muse
+    - Claude Duet
+    - Grok Bot
 strengths:
+  - 国産LLM「Sarashina」のフルスクラッチ開発におけるMLOps/LLMOpsの実践経験
+  - ゼロから立ち上げたMLOps基盤を社内に布教し、共通ツールとして普及させた巻き込み力
+  - Claude Code登場当初からAIを全面的に活用したソフトウェア開発の実践経験、及び開発組織へのAI活用の推進
   - 2000万人規模の大規模Webサービスにおける開発経験 (機械学習/バックエンド)
   - toBの機械学習案件において、顧客対応(問題定義)/データ分析/モデル作成/システム構築を一貫して実施した経験
   - 実際の顧客データ (特に、「汚い」「量の少ない」データ) を利用した機械学習モデル (特に Deep Learning) の作成経験
@@ -144,12 +156,149 @@ workExperience:
   - company: SB Intuitions株式会社
     period: 2026/05〜
     projects:
-      - title: MLOps/LLMOps基盤の構築・運用、関連ツール開発
+      - title: 国産生成AI「Sarashina」のMLOps、その他Platform Engineering
         period: 2026/05〜
         description: |
-          MLOps/LLMOps基盤の構築・運用、及びアノテーション等の関連ツール開発を担当予定。
+          国産生成AI「Sarashina」の開発を支えるMLOps/LLMOps基盤の構築・運用、及び社内開発者向けのPlatform Engineeringを担当。
         highlights: []
         references: []
+        tags: []
+      - title: モデル・データセットを管理するカタログシステムの開発
+        period: 2026/06〜
+        description: |
+          社内で開発される数百のLLMモデル及びデータセットのメタデータを一元管理し、Web UI・REST APIから人もシステムも検索・参照できるカタログシステムを開発。着手から約2ヶ月で提供開始。
+        highlights:
+          - 既存モデルカードを全件調査し、記載項目の98.7%が学習configから機械的に導出可能であることを確認。複数形式の学習configからメタデータを自動抽出するCLIを開発し、登録作業を「パスを指定するだけ」に簡略化
+          - カタログ画面からボタン一つで評価用のアドホックな推論サーバを起動可能にし、モデルの検索から評価までをシームレスに接続
+          - モデル間の系譜(lineage)をDAGとして保持し、祖先・子孫の双方向に辿れる設計を実現
+          - 推奨推論パラメータを保持し、推論サービング側からAPIで参照可能に
+          - 数十〜数百GBのモデル実体はカタログに持たず、計算クラスタからオブジェクトストレージへの非同期コピージョブで配置する構成を採用
+          - AIエージェントからカタログを利用するためのMCPサーバを全社基盤として提供
+        references:
+          - label: 数百の社内LLMを、人からもシステムからも探せるように - モデルカタログを2ヶ月で作った話
+            url: https://www.sbintuitions.co.jp/blog/entry/2026/08/13/100002
+        tags:
+          - Go
+          - React
+          - Terraform
+      - title: AIエージェントの評価・データ合成のためのSandbox環境構築
+        period: 2026/10〜
+        description: |
+          AIエージェントの評価及び学習データ合成のため、数百並列でのデータ合成が可能なSandbox環境を、クラウド・オンプレミスのハイブリッド構成で構築。AIエージェントはAWS上で、vLLMによる推論はオンプレミスのSuperPOD上で実行。
+        highlights:
+          - AIエージェントが生成したコードを使い捨ての隔離環境で安全に実行し、オンプレミスのSuperPODにはvLLMへの推論リクエスト以外を流さない構成を実現
+          - コスト最適化と安全性を両立するため、タスクのリスクに応じて隔離度を変更可能な構成を設計。安全なタスクは同一インスタンスに複数コンテナを同居させてコストを低減し、リスクのあるタスクは1インスタンス1コンテナで完全に隔離
+        references: []
+        tags:
+          - AWS
+          - NVIDIA DGX SuperPOD
+          - Harbor
+          - vLLM
+  - company: 株式会社MIXI
+    period: 2021/03～2026/04
+    projects:
+      - title: 写真アルバムサービスにおける各種機械学習モデルの作成・運用
+        period: 2021/03～2026/04
+        description: |
+          家族向け写真アルバムサービス「みてね」で運用されている各種機械学習モデル(顔検出器など)の改善や開発プロセスの整備、数年前から運用されている機械学習システムの技術的負債解消作業など。
+        highlights: []
+        references: []
+        tags:
+          - Python
+          - TensorFlow
+          - PyTorch
+      - title: 写真アルバムサービスのバックエンド開発
+        period: 2022/10～2026/04
+        description: |
+          家族向け写真アルバムサービス「みてね」におけるバックエンド開発 (Ruby on Rails)。主に「1秒動画」機能や各種レコメンド機能など。
+        highlights: []
+        references: []
+        tags:
+          - Ruby
+          - Ruby on Rails
+          - Sidekiq
+          - FFmpeg
+      - title: 部内のAI活用推進
+        period: 2025/10～2026/04
+        description: |
+          開発組織におけるAIコーディングエージェント活用の推進を担当。
+        highlights:
+          - PR統計からAI導入前後の開発生産性の変化を定量化する分析ツールを開発し、PRの規模やマージまでの時間の変化を可視化
+        references:
+          - label: AIエージェントによる生産性の変化をPRから定量化してみた
+            url: https://zenn.dev/mitene/articles/def2e717bf48c1
+        tags:
+          - Claude Code
+          - Codex
+          - Cursor
+  - company: 株式会社AIメディカルサービス
+    period: 2020/03～2021/02
+    projects:
+      - title: Deep Learning技術を用いた内視鏡 AI 製品の研究開発
+        period: null
+        description: |
+          内視鏡画像から病変を検出する AI モデルの開発を担当。特殊なカメラの特性や医療機関毎のバイアスを意識した画像処理・モデル開発を実施。
+        highlights:
+          - データ管理 / アノテーションツール
+          - 医師の判別スキルを測定するツールの開発 (薬機申請支援)
+        references:
+          - label: 早期胃がんに特化したAI搭載の内視鏡画像診断支援ソフトウェアを発売
+            url: https://www.ai-ms.com/news/product/20240304
+        tags:
+          - Python
+          - PyTorch
+          - OpenCV
+          - ffmpeg
+          - Flask
+          - Pandas
+          - Google Compute Engine
+      - title: 医療機関との共同研究
+        period: null
+        description: |
+          内視鏡を扱う医療機関と共同で、論文発表及び将来の製品開発に向けた共同研究を実施中。他社では実績がない領域での、難易度の高いモデル作成を行う。
+        highlights: []
+        references:
+          - label: ACHIEVEMENTS | INFORMATION | AIメディカルサービス
+            url: https://www.ai-ms.com/information/?category=achievements&page=1
+        tags: []
+      - title: 開発基盤の構築・運用
+        period: null
+        description: |
+          モデル開発で利用するオンプレ開発基盤の構築及び運用を実施。DGX A100 を含むGPUサーバ (GPU約20台)、その他ストレージなど。製品で利用するモデルの継続的改善、開発環境管理、及び薬機申請に向けたエビデンス取得のため、MLOps 基盤 (MLflow) を導入。
+        highlights: []
+        references: []
+        tags:
+          - Ubuntu
+          - CentOS
+          - KVM
+          - Kubernetes
+          - NVIDIA Docker
+          - MLFlow
+  - company: 株式会社スカイディスク
+    period: 2018/08～2020/02
+    projects:
+      - title: Deep Learning技術を活用した外観検査装置の開発
+        period: 2018/08～2018/11
+        description: |
+          Deep Learningによる画像認識技術を応用した、工場ライン向け外観検査装置を開発。撮影方法を工夫し、カメラ1台のみで様々な異常の検出に対応。
+        highlights: []
+        references:
+          - label: AI外観検査機をIoT/M2M展秋で初披露
+            url: https://skydisc.jp/information/1265/
+        tags:
+          - Python
+          - TensorFlow
+          - Keras
+          - OpenCV
+          - Flask
+      - title: 機械学習技術のコンサルティング、PoC、及び顧客システム開発
+        period: 2018/08～2020/02
+        description: |
+          お客様業務のヒアリングから機械学習モデルの作成、顧客システムの開発まで一貫して実施。主に製造業を対象として、顧客ドメイン知識の理解を要する案件を多数経験。
+        highlights: []
+        references:
+          - label: SkyAI
+            url: https://skydisc.jp/service/sky_ai/
         tags: []
   - company: 富士通株式会社
     period: 2014/04～2018/08
@@ -202,99 +351,6 @@ workExperience:
           - TensorFlow
           - Keras
           - OpenCV
-  - company: 株式会社スカイディスク
-    period: 2018/08～2020/02
-    projects:
-      - title: Deep Learning技術を活用した外観検査装置の開発
-        period: 2018/08～2018/11
-        description: |
-          Deep Learningによる画像認識技術を応用した、工場ライン向け外観検査装置を開発。撮影方法を工夫し、カメラ1台のみで様々な異常の検出に対応。
-        highlights: []
-        references:
-          - label: AI外観検査機をIoT/M2M展秋で初披露
-            url: https://skydisc.jp/information/1265/
-        tags:
-          - Python
-          - TensorFlow
-          - Keras
-          - OpenCV
-          - Flask
-      - title: 機械学習技術のコンサルティング、PoC、及び顧客システム開発
-        period: 2018/08～2020/02
-        description: |
-          お客様業務のヒアリングから機械学習モデルの作成、顧客システムの開発まで一貫して実施。主に製造業を対象として、顧客ドメイン知識の理解を要する案件を多数経験。
-        highlights: []
-        references:
-          - label: SkyAI
-            url: https://skydisc.jp/service/sky_ai/
-        tags: []
-  - company: 株式会社AIメディカルサービス
-    period: 2020/02～2021/02
-    projects:
-      - title: Deep Learning技術を用いた内視鏡 AI 製品の研究開発
-        period: null
-        description: |
-          内視鏡画像から病変を検出する AI モデルの開発を担当。特殊なカメラの特性や医療機関毎のバイアスを意識した画像処理・モデル開発を実施。
-        highlights:
-          - データ管理 / アノテーションツール
-          - 医師の判別スキルを測定するツールの開発 (薬機申請支援)
-        references:
-          - label: 早期胃がんに特化したAI搭載の内視鏡画像診断支援ソフトウェアを発売
-            url: https://www.ai-ms.com/news/product/20240304
-        tags:
-          - Python
-          - PyTorch
-          - OpenCV
-          - ffmpeg
-          - Flask
-          - Pandas
-          - Google Compute Engine
-      - title: 医療機関との共同研究
-        period: null
-        description: |
-          内視鏡を扱う医療機関と共同で、論文発表及び将来の製品開発に向けた共同研究を実施中。他社では実績がない領域での、難易度の高いモデル作成を行う。
-        highlights: []
-        references:
-          - label: ACHIEVEMENTS | INFORMATION | AIメディカルサービス
-            url: https://www.ai-ms.com/information/?category=achievements&page=1
-        tags: []
-      - title: 開発基盤の構築・運用
-        period: null
-        description: |
-          モデル開発で利用するオンプレ開発基盤の構築及び運用を実施。DGX A100 を含むGPUサーバ (GPU約20台)、その他ストレージなど。製品で利用するモデルの継続的改善、開発環境管理、及び薬機申請に向けたエビデンス取得のため、MLOps 基盤 (MLflow) を導入。
-        highlights: []
-        references: []
-        tags:
-          - Ubuntu
-          - CentOS
-          - KVM
-          - Kubernetes
-          - NVIDIA Docker
-          - MLFlow
-  - company: 株式会社MIXI
-    period: 2021/03～2026/04
-    projects:
-      - title: 写真アルバムサービスにおける各種機械学習モデルの作成・運用
-        period: 2021/03～2026/04
-        description: |
-          家族向け写真アルバムサービス「みてね」で運用されている各種機械学習モデル(顔検出器など)の改善や開発プロセスの整備、数年前から運用されている機械学習システムの技術的負債解消作業など。
-        highlights: []
-        references: []
-        tags:
-          - Python
-          - TensorFlow
-          - PyTorch
-      - title: 写真アルバムサービスのバックエンド開発
-        period: 2022/10～2026/04
-        description: |
-          家族向け写真アルバムサービス「みてね」におけるバックエンド開発 (Ruby on Rails)。主に「1秒動画」機能や各種レコメンド機能など。
-        highlights: []
-        references: []
-        tags:
-          - Ruby
-          - Ruby on Rails
-          - Sidekiq
-          - FFmpeg
 ossContributions:
   - project: Serena MCP Server
     description: |
