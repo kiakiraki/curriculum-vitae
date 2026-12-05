@@ -13,17 +13,17 @@ const { data } = Astro.props
   <div class="info-grid">
     <div class="info-item">
       <strong>氏名</strong>
-      <span>{data.name.ja} ({data.name.en})</span>
+      <span>
+        {data.name.ja} ({data.name.en})
+      </span>
     </div>
-    {
-      data.links.map((link) => (
-        <div class="info-item">
-          <strong>{link.label}</strong>
-          <a href={link.url} target="_blank" rel="noopener noreferrer">
-            {link.displayText}
-          </a>
-        </div>
-      ))
-    }
+    {data.links.map((link) => (
+      <div class="info-item">
+        <strong>{link.label}</strong>
+        <a href={link.url} target="_blank" rel="noopener noreferrer">
+          {link.displayText}
+        </a>
+      </div>
+    ))}
   </div>
 </section>
