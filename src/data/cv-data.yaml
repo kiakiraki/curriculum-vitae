@@ -35,7 +35,7 @@ career:
   - period: 2026/05〜
     company: SB Intuitions株式会社
     details:
-      - プロダクト開発本部 AI Enabling部
+      - プロダクト開発本部 MLOps Engineer / Platform Engineer
   - period: 2021/03〜2026/04
     company: 株式会社MIXI
     details:
@@ -182,6 +182,99 @@ workExperience:
           - NVIDIA DGX SuperPOD
           - Harbor
           - vLLM
+  - company: 株式会社MIXI
+    period: 2021/03～2026/04
+    projects:
+      - title: 写真アルバムサービスにおける各種機械学習モデルの作成・運用
+        period: 2021/03～2026/04
+        description: |
+          家族向け写真アルバムサービス「みてね」で運用されている各種機械学習モデル(顔検出器など)の改善や開発プロセスの整備、数年前から運用されている機械学習システムの技術的負債解消作業など。
+        highlights: []
+        references: []
+        tags:
+          - Python
+          - TensorFlow
+          - PyTorch
+      - title: 写真アルバムサービスのバックエンド開発
+        period: 2022/10～2026/04
+        description: |
+          家族向け写真アルバムサービス「みてね」におけるバックエンド開発 (Ruby on Rails)。主に「1秒動画」機能や各種レコメンド機能など。
+        highlights: []
+        references: []
+        tags:
+          - Ruby
+          - Ruby on Rails
+          - Sidekiq
+          - FFmpeg
+  - company: 株式会社AIメディカルサービス
+    period: 2020/02～2021/02
+    projects:
+      - title: Deep Learning技術を用いた内視鏡 AI 製品の研究開発
+        period: null
+        description: |
+          内視鏡画像から病変を検出する AI モデルの開発を担当。特殊なカメラの特性や医療機関毎のバイアスを意識した画像処理・モデル開発を実施。
+        highlights:
+          - データ管理 / アノテーションツール
+          - 医師の判別スキルを測定するツールの開発 (薬機申請支援)
+        references:
+          - label: 早期胃がんに特化したAI搭載の内視鏡画像診断支援ソフトウェアを発売
+            url: https://www.ai-ms.com/news/product/20240304
+        tags:
+          - Python
+          - PyTorch
+          - OpenCV
+          - ffmpeg
+          - Flask
+          - Pandas
+          - Google Compute Engine
+      - title: 医療機関との共同研究
+        period: null
+        description: |
+          内視鏡を扱う医療機関と共同で、論文発表及び将来の製品開発に向けた共同研究を実施中。他社では実績がない領域での、難易度の高いモデル作成を行う。
+        highlights: []
+        references:
+          - label: ACHIEVEMENTS | INFORMATION | AIメディカルサービス
+            url: https://www.ai-ms.com/information/?category=achievements&page=1
+        tags: []
+      - title: 開発基盤の構築・運用
+        period: null
+        description: |
+          モデル開発で利用するオンプレ開発基盤の構築及び運用を実施。DGX A100 を含むGPUサーバ (GPU約20台)、その他ストレージなど。製品で利用するモデルの継続的改善、開発環境管理、及び薬機申請に向けたエビデンス取得のため、MLOps 基盤 (MLflow) を導入。
+        highlights: []
+        references: []
+        tags:
+          - Ubuntu
+          - CentOS
+          - KVM
+          - Kubernetes
+          - NVIDIA Docker
+          - MLFlow
+  - company: 株式会社スカイディスク
+    period: 2018/08～2020/02
+    projects:
+      - title: Deep Learning技術を活用した外観検査装置の開発
+        period: 2018/08～2018/11
+        description: |
+          Deep Learningによる画像認識技術を応用した、工場ライン向け外観検査装置を開発。撮影方法を工夫し、カメラ1台のみで様々な異常の検出に対応。
+        highlights: []
+        references:
+          - label: AI外観検査機をIoT/M2M展秋で初披露
+            url: https://skydisc.jp/information/1265/
+        tags:
+          - Python
+          - TensorFlow
+          - Keras
+          - OpenCV
+          - Flask
+      - title: 機械学習技術のコンサルティング、PoC、及び顧客システム開発
+        period: 2018/08～2020/02
+        description: |
+          お客様業務のヒアリングから機械学習モデルの作成、顧客システムの開発まで一貫して実施。主に製造業を対象として、顧客ドメイン知識の理解を要する案件を多数経験。
+        highlights: []
+        references:
+          - label: SkyAI
+            url: https://skydisc.jp/service/sky_ai/
+        tags: []
   - company: 富士通株式会社
     period: 2014/04～2018/08
     projects:
@@ -233,99 +326,6 @@ workExperience:
           - TensorFlow
           - Keras
           - OpenCV
-  - company: 株式会社スカイディスク
-    period: 2018/08～2020/02
-    projects:
-      - title: Deep Learning技術を活用した外観検査装置の開発
-        period: 2018/08～2018/11
-        description: |
-          Deep Learningによる画像認識技術を応用した、工場ライン向け外観検査装置を開発。撮影方法を工夫し、カメラ1台のみで様々な異常の検出に対応。
-        highlights: []
-        references:
-          - label: AI外観検査機をIoT/M2M展秋で初披露
-            url: https://skydisc.jp/information/1265/
-        tags:
-          - Python
-          - TensorFlow
-          - Keras
-          - OpenCV
-          - Flask
-      - title: 機械学習技術のコンサルティング、PoC、及び顧客システム開発
-        period: 2018/08～2020/02
-        description: |
-          お客様業務のヒアリングから機械学習モデルの作成、顧客システムの開発まで一貫して実施。主に製造業を対象として、顧客ドメイン知識の理解を要する案件を多数経験。
-        highlights: []
-        references:
-          - label: SkyAI
-            url: https://skydisc.jp/service/sky_ai/
-        tags: []
-  - company: 株式会社AIメディカルサービス
-    period: 2020/02～2021/02
-    projects:
-      - title: Deep Learning技術を用いた内視鏡 AI 製品の研究開発
-        period: null
-        description: |
-          内視鏡画像から病変を検出する AI モデルの開発を担当。特殊なカメラの特性や医療機関毎のバイアスを意識した画像処理・モデル開発を実施。
-        highlights:
-          - データ管理 / アノテーションツール
-          - 医師の判別スキルを測定するツールの開発 (薬機申請支援)
-        references:
-          - label: 早期胃がんに特化したAI搭載の内視鏡画像診断支援ソフトウェアを発売
-            url: https://www.ai-ms.com/news/product/20240304
-        tags:
-          - Python
-          - PyTorch
-          - OpenCV
-          - ffmpeg
-          - Flask
-          - Pandas
-          - Google Compute Engine
-      - title: 医療機関との共同研究
-        period: null
-        description: |
-          内視鏡を扱う医療機関と共同で、論文発表及び将来の製品開発に向けた共同研究を実施中。他社では実績がない領域での、難易度の高いモデル作成を行う。
-        highlights: []
-        references:
-          - label: ACHIEVEMENTS | INFORMATION | AIメディカルサービス
-            url: https://www.ai-ms.com/information/?category=achievements&page=1
-        tags: []
-      - title: 開発基盤の構築・運用
-        period: null
-        description: |
-          モデル開発で利用するオンプレ開発基盤の構築及び運用を実施。DGX A100 を含むGPUサーバ (GPU約20台)、その他ストレージなど。製品で利用するモデルの継続的改善、開発環境管理、及び薬機申請に向けたエビデンス取得のため、MLOps 基盤 (MLflow) を導入。
-        highlights: []
-        references: []
-        tags:
-          - Ubuntu
-          - CentOS
-          - KVM
-          - Kubernetes
-          - NVIDIA Docker
-          - MLFlow
-  - company: 株式会社MIXI
-    period: 2021/03～2026/04
-    projects:
-      - title: 写真アルバムサービスにおける各種機械学習モデルの作成・運用
-        period: 2021/03～2026/04
-        description: |
-          家族向け写真アルバムサービス「みてね」で運用されている各種機械学習モデル(顔検出器など)の改善や開発プロセスの整備、数年前から運用されている機械学習システムの技術的負債解消作業など。
-        highlights: []
-        references: []
-        tags:
-          - Python
-          - TensorFlow
-          - PyTorch
-      - title: 写真アルバムサービスのバックエンド開発
-        period: 2022/10～2026/04
-        description: |
-          家族向け写真アルバムサービス「みてね」におけるバックエンド開発 (Ruby on Rails)。主に「1秒動画」機能や各種レコメンド機能など。
-        highlights: []
-        references: []
-        tags:
-          - Ruby
-          - Ruby on Rails
-          - Sidekiq
-          - FFmpeg
 ossContributions:
   - project: Serena MCP Server
     description: |
