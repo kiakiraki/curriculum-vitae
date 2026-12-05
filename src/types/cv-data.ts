@@ -88,6 +88,14 @@ export interface CVPersonalProject {
   tags: string[]
 }
 
+export interface CVTalk {
+  date: string
+  event: string
+  eventUrl: string
+  title: string
+  slides: CVProjectReference | null
+}
+
 export interface CVOtherItem {
   content: string
   reference: CVProjectReference | null
@@ -103,5 +111,6 @@ export interface CVData {
   workExperience: CVWorkExperience[]
   ossContributions: CVOSSContribution[]
   personalProjects: CVPersonalProject[]
+  talks: CVTalk[]
   others: CVOtherItem[]
 }
