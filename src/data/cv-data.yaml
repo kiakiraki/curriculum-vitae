@@ -89,7 +89,7 @@ skills:
       - Kubeflow
   - category: Backend
     description: |
-      業務で約5年、Ruby on Railsを用いたWebサービス開発を実施。MIXIでは、最大2000万ユーザ規模のWebサービスの開発・運用を実施した。
+      業務で約5年、Webサービスのバックエンド開発を実施。MIXIでは、Ruby on Railsを用いて最大2000万ユーザ規模のWebサービスの開発・運用を実施した。
 
       その他、Python / Flask / FastAPIを用いた開発経験などもあり。
     tags:
@@ -142,6 +142,7 @@ aiTools:
 strengths:
   - 国産LLM「Sarashina」のフルスクラッチ開発におけるMLOps/LLMOpsの実践経験
   - ゼロから立ち上げたMLOps基盤を社内に布教し、共通ツールとして普及させた巻き込み力
+  - Claude Code登場当初からAIを全面的に活用したソフトウェア開発の実践経験、及び開発組織へのAI活用の推進
   - 2000万人規模の大規模Webサービスにおける開発経験 (機械学習/バックエンド)
   - toBの機械学習案件において、顧客対応(問題定義)/データ分析/モデル作成/システム構築を一貫して実施した経験
   - 実際の顧客データ (特に、「汚い」「量の少ない」データ) を利用した機械学習モデル (特に Deep Learning) の作成経験
@@ -217,6 +218,19 @@ workExperience:
           - Ruby on Rails
           - Sidekiq
           - FFmpeg
+      - title: 部内のAI活用推進
+        period: 2025/10～2026/04
+        description: |
+          開発組織におけるAIコーディングエージェント活用の推進を担当。
+        highlights:
+          - PR統計からAI導入前後の開発生産性の変化を定量化する分析ツールを開発し、PRの規模やマージまでの時間の変化を可視化
+        references:
+          - label: AIエージェントによる生産性の変化をPRから定量化してみた
+            url: https://zenn.dev/mitene/articles/def2e717bf48c1
+        tags:
+          - Claude Code
+          - Codex
+          - Cursor
   - company: 株式会社AIメディカルサービス
     period: 2020/03～2021/02
     projects:
