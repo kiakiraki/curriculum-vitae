@@ -14,14 +14,18 @@ const { data } = Astro.props
   <div class="skill-category">
     <h3>業務で利用しているもの</h3>
     <div class="tech-list">
-      {data.work.map((tool) => <span class="tech-tag">{tool}</span>)}
+      {data.work.map((tool) => (
+        <span class="tech-tag">{tool}</span>
+      ))}
     </div>
   </div>
 
   <div class="skill-category">
     <h3>プライベートで利用しているもの</h3>
     <div class="tech-list">
-      {data.private.map((tool) => <span class="tech-tag">{tool}</span>)}
+      {data.private.map((tool) => (
+        <span class="tech-tag">{tool}</span>
+      ))}
     </div>
   </div>
 </section>
