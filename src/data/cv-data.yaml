@@ -484,7 +484,9 @@ talks:
     event: gotanda.sre#2
     eventUrl: https://gotanda-sre.connpass.com/event/410471/
     title: 国産生成AI「Sarashina」のMLOps
-    slides: null
+    slides:
+      label: Speaker Deck
+      url: https://speakerdeck.com/kiakiraki/gotanda-dot-sre
   - date: 2026/08/19
     event: 'Claude Code Fable 5 meetup！ #1'
     eventUrl: https://findy-aiplus.connpass.com/event/401663/
