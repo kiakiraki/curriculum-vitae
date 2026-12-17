@@ -188,7 +188,9 @@ workExperience:
         highlights:
           - AIエージェントが生成したコードを使い捨ての隔離環境で安全に実行し、オンプレミスのSuperPODにはvLLMへの推論リクエスト以外を流さない構成を実現
           - コスト最適化と安全性を両立するため、タスクのリスクに応じて隔離度を変更可能な構成を設計。安全なタスクは同一インスタンスに複数コンテナを同居させてコストを低減し、リスクのあるタスクは1インスタンス1コンテナで完全に隔離
-        references: []
+        references:
+          - label: AIエージェント向けサンドボックス環境の紹介
+            url: https://www.sbintuitions.co.jp/blog/entry/2026/12/17/095638
         tags:
           - AWS
           - NVIDIA DGX SuperPOD
